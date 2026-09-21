@@ -62,10 +62,8 @@ Engenheiro focado em desenvolvimento de software backend, arquiteturas em camada
 
 ---
 
-### Estatísticas do GitHub
+### Estatísticas de Contribuição
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=GermanoRoberto&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Estatísticas do GitHub" />
-  <br>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GermanoRoberto&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens Mais Utilizadas" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=GermanoRoberto&theme=tokyonight&hide_border=true" alt="Streak de Contribuições no GitHub" />
 </div>
