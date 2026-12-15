@@ -1,7 +1,7 @@
 <div align="center">
   <h1>Germano Roberto</h1>
-  <p><strong>Engenheiro de Computação | Cibersegurança, Infraestrutura de TI, NOC & IA Local (AIOps)</strong></p>
-  <p>Sustentação de operações distribuídas, ciberdefesa, governança de ativos (ITAM/SAM) e desenvolvimento de soluções próprias com Inteligência Artificial 100% local.</p>
+  <p><strong>Analista de TI | Infraestrutura, Monitoramento (AIOps) e Endpoint Security | Engenheiro de Computação</strong></p>
+  <p>Suporte N1/N2, redes, infraestrutura e segurança de endpoints em operações distribuídas, com soluções próprias de Inteligência Artificial 100% local.</p>
 
   <p>
     <a href="https://github.com/GermanoRoberto"><img src="https://img.shields.io/badge/GitHub-GermanoRoberto-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
@@ -14,7 +14,7 @@
 
 ### Visão & Atuação Profissional
 
-Minha atuação une **Cibersegurança**, **Infraestrutura de TI / Observabilidade (NOC)** e **Engenharia de Software com IA Local**, sustentando operações distribuídas em **26 unidades (4 estados)** com foco em alta disponibilidade, privacidade de dados e governança:
+Minha atuação une **Infraestrutura de TI e Monitoramento (NOC)**, **Segurança de Endpoints** e **Desenvolvimento com IA Local**, sustentando operações distribuídas em **26 unidades (4 estados)** com foco em alta disponibilidade, privacidade de dados e governança:
 
 - **Observabilidade & Alta Disponibilidade (NOC/AIOps)**: Monitoramento integrado ao Zabbix cobrindo **323 ativos e 21 links**, mantendo **99,12% de disponibilidade de rede** (ERP de produção em **100%**) e tempo mediano de resposta a incidentes de **10,8 minutos**.
 - **Ciberdefesa & Conformidade (ITAM/SAM)**: Gestão de segurança de endpoints, postura Zero Trust, controle de acessos e auditoria contínua de **272 computadores e 8.202 softwares**, com **171 regras de conformidade** e remediação automatizada.
@@ -24,15 +24,15 @@ Minha atuação une **Cibersegurança**, **Infraestrutura de TI / Observabilidad
 
 ### Projetos em Destaque
 
-#### [VextHub](https://github.com/GermanoRoberto/VEXTHub) & VEXT NOC *(Ecossistema de Ciberdefesa, Endpoints & Monitoramento)*
-> **Plataforma modular de Gestão de Endpoints, Vulnerabilidades (TVM/CISA KEV), Zero Trust e Observabilidade NOC**
-- **[VextHub](https://github.com/GermanoRoberto/VEXTHub)** *(Next.js, TypeScript, Agente C# .NET)*: Gestão contínua de vulnerabilidades, detecção de ameaças e combinações tóxicas (MITRE ATT&CK), radar de Shadow IT/túneis reversos, feed de quarentena para firewalls (pfSense, FortiGate, MikroTik) e auditoria de conformidade (ISO 27001, LGPD, CIS Controls v8).
+#### VEXT NOC & [VextHub](https://github.com/GermanoRoberto/VEXTHub) *(Monitoramento, Endpoints & Ciberdefesa)*
+> **O VEXT NOC é a evolução do VextHub, projeto de estudo em defesa cibernética encerrado em 2026**
 - **VEXT NOC** *(Corporativo / Privado — Node.js, Zabbix API, SQLite WAL, Ollama)*: Centro de comando em tempo real com telemetria SSE, proteção de ativos críticos, diagnósticos locais por IA e auditoria pericial de SLA.
+- **[VextHub](https://github.com/GermanoRoberto/VEXTHub)** *(Projeto de estudo encerrado: Next.js, TypeScript, Agente C# .NET)*: Gestão contínua de vulnerabilidades, detecção de ameaças e combinações tóxicas (MITRE ATT&CK), radar de Shadow IT/túneis reversos, feed de quarentena para firewalls (pfSense, FortiGate, MikroTik) e auditoria de conformidade (ISO 27001, LGPD, CIS Controls v8).
 
-#### Segundo Cérebro / Cérebro de Processos *(Corporativo / Privado)*
-> **Motor Offline de Gestão de Conhecimento & Bot de Suporte Interno com IA Local**
-- Desenvolvido em **Python** com **Telegram + BM25 Multi-Nível + Ollama local + Watchdog em tempo real + Active Learning** sobre cofre Markdown/Obsidian.
-- Atingiu **100% de aprovação em 338 validações sobre 204 tipos de dúvidas mapeadas**, compila **57 guias interativos HTML offline** (com lightbox e impressão PDF) e aplica retenção automática de histórico com sanitização LGPD.
+#### WikiTI *(Corporativo / Privado)*
+> **Base de Conhecimento da Equipe de TI com IA 100% Local**
+- Base de procedimentos internos da equipe de TI, desenvolvida em **Python** com **IA 100% local** e consultada via **Telegram** (BM25 + Ollama local).
+- Atingiu **100% de aprovação em 338 validações sobre 204 tipos de dúvidas mapeadas**, gera **57 guias interativos offline** e aplica exclusão automática de histórico a cada 7 dias.
 
 #### [PhoneDesk](https://github.com/GermanoRoberto/phonedesk) *(Open-Source)*
 > **Smart Desk Panel, Stream Deck & Central de Produtividade Multiplataforma**
